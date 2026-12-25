@@ -1,0 +1,25 @@
+{
+  "spec": "1",
+  "name": "人际温度计",
+  "version": "1.0.0",
+  "category": "生活",
+  "tags": [
+    "人际维护",
+    "生日提醒",
+    "联系频率",
+    "礼物想法"
+  ],
+  "summary": "谁该联系了、生日礼物想法一屏看清",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "author": {
+    "name": "leia05530-cpu",
+    "inviteCode": "",
+    "links": {
+      "x": "",
+      "xiaohongshu": "",
+      "bilibili": "",
+      "douyin": ""
+    }
+  }
+}

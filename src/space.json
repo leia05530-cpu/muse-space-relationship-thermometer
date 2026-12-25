@@ -1,0 +1,8 @@
+{
+  "description": "联系频率上次聊什么生日礼物该联系队列",
+  "entry": "client/dist/index.html",
+  "name": "人际温度计",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "relationship-thermometer"
+}
